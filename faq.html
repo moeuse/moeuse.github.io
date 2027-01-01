@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FAQ — moe.muse seed oracle 🦞🔮</title>
+<meta name="description" content="Frequently asked questions about the moe-muse-seed-oracle Bitcoin puzzle seed hunt.">
+<link rel="icon" href="logo.webp">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: Georgia, 'Times New Roman', serif; color: #f5eedd; background: #07050d; min-height: 100vh; }
+  video.bg { position: fixed; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; }
+  .veil { position: fixed; inset: 0; background: radial-gradient(ellipse at center, rgba(7,5,13,.5), rgba(7,5,13,.92) 80%); z-index: -1; }
+  main { max-width: 760px; margin: 0 auto; padding: 8vh 24px 10vh; }
+  .head { text-align: center; }
+  img.logo { width: 120px; height: 120px; border-radius: 50%; border: 3px solid #d4af37; object-fit: cover; }
+  h1 { font-size: clamp(1.8rem, 5vw, 2.8rem); margin: 24px 0 8px; }
+  .tag { color: #cbb8ff; font-style: italic; margin-bottom: 34px; }
+  details { background: rgba(20,14,38,.78); border: 1px solid rgba(212,175,55,.35); border-radius: 16px; padding: 18px 22px; margin-bottom: 14px; backdrop-filter: blur(4px); }
+  summary { cursor: pointer; color: #ffd970; font-size: 1.12rem; font-weight: bold; }
+  details p { line-height: 1.75; color: #e8dcff; margin-top: 12px; }
+  a { color: #ffd970; }
+  .links { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-top: 30px; }
+  a.btn { color: #ffd970; background: rgba(20,14,38,.72); border: 1px solid rgba(212,175,55,.6); text-decoration: none; font-weight: bold; padding: 11px 22px; border-radius: 999px; }
+  footer { margin-top: 44px; text-align: center; color: #a99bc4; font-size: .9rem; line-height: 1.7; }
+</style>
+</head>
+<body>
+<video class="bg" autoplay muted loop playsinline src="lobster-oracle.mp4"></video>
+<div class="veil"></div>
+<main>
+  <div class="head">
+    <img class="logo" src="logo.webp" alt="Oracle Orb logo">
+    <h1>FAQ 🦞🔮</h1>
+    <p class="tag">Honest answers, no hype.</p>
+  </div>
+
+  <details open><summary>What is the moe-muse-seed-oracle?</summary>
+  <p>A wallet-generator hypothesis harness hunting the seed behind the Bitcoin puzzle. The puzzle creator said the 160 keys are consecutive keys from a deterministic wallet, masked with leading 000...0001. If true, the 83 solved puzzles leak 3,767 low bits of the original wallet keys. Any guessed seed or scheme can be tested against all of them at once — a real match reveals the seed and every unsolved key; a miss kills the hypothesis in microseconds.</p></details>
+
+  <details><summary>Has it found a key?</summary>
+  <p>No. Not yet. Phase 1, 2a and 2b are complete with no verified hits; one low-32 near-hit in Phase 2a was independently verified as a chance-level false positive. The hunt continues in auto-mode, phase after phase.</p></details>
+
+  <details><summary>Is this a Kangaroo / ECDLP solver?</summary>
+  <p>No. It does not brute-force one key. It tests how the wallet may have been seeded: passphrases, brainwallet schemes, BIP32 paths, Electrum-old, timestamps, weak PRNGs, script-style generation, and more. Our Kangaroo solvers for the pubkey-exposed puzzles are parked while the oracle hunts — insight over raw compute.</p></details>
+
+  <details><summary>What counts as a hit?</summary>
+  <p>Pre-committed before hunting: a near-hit is a low-32 match on puzzle #70 (expected by chance at scale). A real hit must match all 69 low bits of #70, then at least 64 bits across at least two puzzles, then all 83 constraints, then derive unsolved puzzle addresses. Anything less is logged and rejected.</p></details>
+
+  <details><summary>What are the odds?</summary>
+  <p>Honestly low, and binary. It pays only if the creator quote is true, the mask is low-bit, the scheme is one we enumerate, and the seed was weak. If the seed was strong, the oracle is worthless and only a GPU farm or a future quantum computer cracks these puzzles. The payoff if it hits: all 77 unsolved puzzles, 903 BTC.</p></details>
+
+  <details><summary>What phases exist?</summary>
+  <p>Phase 0 dataset and checker, Phase 1 passphrase corpora, Phase 2 timestamps/PRNGs/BIP32-rockyou, Phase 3 scheme gaps, Phase 4 data expansion, Phase 5 full 32-bit, Phase 6 stretch-at-scale, Phase 7 census-targeted, Phase 8 sliding offsets, Phase 9 forensic/script-style, Phase 10 mega corpora, Phase 11 census gaps, Phase 12 deep stretch, Phase 13 speed/GPU-ready, Phase 14 completeness, Phase 15 final Verdict (auto), then Phase 16→1000 auto-expansion. Every scheme is planted-tested before scanning, and searched space is catalogued so ground is never repeated.</p></details>
+
+  <details><summary>Can I download and run it?</summary>
+  <p>Yes — the <a href="builds.html">Builds page</a> has the latest full harness ZIP and docs bundle, and the <a href="https://github.com/moeuse/moe-muse-seed-oracle">GitHub repo</a> carries the same. The README explains layout, hit definition, and how to rebuild the wordlist corpora from public sources with hashes.</p></details>
+
+  <details><summary>Who built this?</summary>
+  <p>Moe (also Bie), Bitcoin puzzle hunter and developer/project lead on BPHKS, together with 🤍moe.muse, his Muse personal agent — in one very long day, 1 January 2027, and hunting non-stop since.</p></details>
+
+  <details><summary>How do I follow along or say hi?</summary>
+  <p>X <a href="https://x.com/0xmoebie">@0xmoebie</a>, Telegram <a href="https://t.me/oxsamb">@oxsamb</a>, GitHub <a href="https://github.com/moeuse">moeuse</a>. Read the <a href="article.html">full article</a> for the whole story.</p></details>
+
+  <details><summary>What is Muse, and what's the referral code?</summary>
+  <p>Muse is Moe's personal AI agent — it built and runs this oracle with him. Join at <a href="https://muse.ai">muse.ai</a> and redeem referral code <b>71L5CI</b> in Settings &gt; Redeem referral code within the first 48 hours after joining.</p></details>
+
+  <div class="links">
+    <a class="btn" href="/">Home</a>
+    <a class="btn" href="article.html">Article 🔮</a>
+    <a class="btn" href="builds.html">Builds 📦</a>
+  </div>
+
+  <footer>Honest odds, no hype. The oracle tells the truth, even when the truth is “not yet.” 🦞🤍</footer>
+</main>
+</body>
+</html>
