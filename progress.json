@@ -1,10 +1,10 @@
 {
-  "updated_wib": "2027-01-01 23:19",
+  "updated_wib": "2027-01-01 23:30",
   "phase": "2c",
   "phase_name": "BIP32 full rockyou",
   "status": "running",
-  "percent": 82,
-  "detail": "11.8M of 14.3M passwords swept as BIP32 seeds (x3 seed sources x9 paths x3 offsets), no hits",
+  "percent": 92,
+  "detail": "13.2M of 14.3M passwords swept as BIP32 seeds (x3 seed sources x9 paths x3 offsets), no hits",
   "completed": ["Phase 1 passphrase corpora", "Phase 2a timestamps (1 false near-hit)", "Phase 2b era PRNGs"],
   "next": "Phase 3 scheme gaps (auto)",
   "hits": 0,
