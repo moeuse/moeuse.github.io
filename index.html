@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>moe.muse seed oracle 🦞🔮</title>
+<meta name="description" content="A wallet-generator hypothesis harness hunting the seed behind the Bitcoin puzzle: 83 solved puzzles leak 3,767 low bits — any guessed seed can be tested against all of them at once.">
+<link rel="icon" href="logo.webp">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: Georgia, 'Times New Roman', serif; color: #f5eedd; background: #07050d; min-height: 100vh; overflow-x: hidden; }
+  video.bg { position: fixed; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; }
+  .veil { position: fixed; inset: 0; background: radial-gradient(ellipse at center, rgba(7,5,13,.45), rgba(7,5,13,.88) 78%); z-index: -1; }
+  main { max-width: 760px; margin: 0 auto; padding: 8vh 24px 10vh; text-align: center; }
+  img.logo { width: 168px; height: 168px; border-radius: 50%; border: 3px solid #d4af37; object-fit: cover; box-shadow: 0 0 60px rgba(150,90,255,.45); }
+  h1 { font-size: clamp(2rem, 6vw, 3.4rem); margin: 28px 0 6px; letter-spacing: .02em; }
+  .tag { color: #cbb8ff; font-style: italic; margin-bottom: 34px; }
+  .stats { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-bottom: 38px; }
+  .stat { background: rgba(20,14,38,.72); border: 1px solid rgba(212,175,55,.35); border-radius: 14px; padding: 14px 20px; min-width: 118px; backdrop-filter: blur(4px); }
+  .stat b { display: block; font-size: 1.55rem; color: #ffd970; }
+  .stat span { font-size: .82rem; color: #d8cdb4; }
+  p.lede { font-size: 1.12rem; line-height: 1.75; text-align: left; margin-bottom: 20px; }
+  blockquote { border-left: 3px solid #d4af37; padding: 6px 0 6px 18px; text-align: left; font-style: italic; color: #e8dcff; margin: 26px 0; line-height: 1.7; }
+  .links { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; margin: 36px 0 8px; }
+  a.btn { color: #0b0714; background: linear-gradient(135deg, #ffd970, #d4af37); text-decoration: none; font-weight: bold; padding: 13px 26px; border-radius: 999px; }
+  a.btn.ghost { color: #ffd970; background: rgba(20,14,38,.72); border: 1px solid rgba(212,175,55,.6); }
+  footer { margin-top: 54px; color: #a99bc4; font-size: .9rem; line-height: 1.7; }
+</style>
+</head>
+<body>
+<video class="bg" autoplay muted loop playsinline src="lobster-oracle.mp4"></video>
+<div class="veil"></div>
+<main>
+  <img class="logo" src="logo.webp" alt="Oracle Orb logo">
+  <h1>moe.muse seed oracle 🦞🔮</h1>
+  <p class="tag">Hunting the seed behind the Bitcoin puzzle — by Moe + 🤍moe.muse</p>
+
+  <div class="stats">
+    <div class="stat"><b>160</b><span>puzzles</span></div>
+    <div class="stat"><b>83</b><span>solved</span></div>
+    <div class="stat"><b>77</b><span>unsolved</span></div>
+    <div class="stat"><b>903 BTC</b><span>still waiting</span></div>
+    <div class="stat"><b>3,767</b><span>leaked low bits</span></div>
+  </div>
+
+  <p class="lede">In 2015, someone funded 160 Bitcoin puzzle addresses. In 2017, an account claiming to be the creator wrote:</p>
+  <blockquote>“There is no pattern. It is just consecutive keys from a deterministic wallet (masked with leading 000...0001 to set difficulty).”</blockquote>
+  <p class="lede">If that is true, every solved puzzle leaks the low bits of an original wallet key — 3,767 known bits in total. Any guessed seed or wallet scheme can be tested against all of them at once. A real match reveals the seed, and with it every unsolved key. A miss kills the hypothesis in microseconds.</p>
+  <p class="lede">The oracle is our hypothesis harness: passphrase corpora, brainwallet schemes, BIP32 paths, Electrum-old, timestamps, weak PRNGs — phase after phase, planted-tested, catalogued, never repeating ground. No key found yet. The hunt runs non-stop, in auto-mode, toward a final verdict — and beyond, if the seed is still hiding.</p>
+
+  <div class="links">
+    <a class="btn" href="https://muse.ai/s/moe-muse-seed-oracle-xso7xevk6hjrxw/TG62exsuVB0BK8S0u2XDGN4BH-e5wHby94LQ9MYjjVQ">Read the full article 🔮</a>
+    <a class="btn ghost" href="https://github.com/moeuse">GitHub · moeuse</a>
+  </div>
+
+  <footer>
+    Built 1 January 2027 · honest odds, no hype<br>
+    The oracle tells the truth, even when the truth is “not yet.” 🦞🤍
+  </footer>
+</main>
+</body>
+</html>
