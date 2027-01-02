@@ -34,7 +34,7 @@
 
   <div class="card">
     <h2>Latest build — full harness ZIP</h2>
-    <p>The complete oracle: constraint dataset (83 puzzles, 3,767 low bits), checker, C scanners, every phase runner 0→15 plus the 16→1000 expansion generator, planted tests, catalogue, README with corpus rebuild instructions, and Logo 4. Status at this build: Phase 1, 2a, 2b complete — no hits; Phase 2c hunting; 3–14 build-ready.</p>
+    <p>The complete oracle: constraint dataset (83 puzzles, 3,767 low bits), checker, C scanners, every phase runner 0→15 plus the 16→1000 expansion generator, planted tests, catalogue, README with corpus rebuild instructions, and Logo 4. Status at this build (2027-01-02 18:56 WIB): Phases 1, 2a, 2b, 2c, 3, 4 complete — no verified hit; Phase 5 full 32-bit space running (1.2%, self-healing); Phase 5.5 queued; 6–14 build-ready; 15 Verdict + 16→1000 auto.</p>
     <a class="btn" href="builds/moe-muse-seed-oracle-latest.zip">Download latest ZIP</a>
   </div>
 
@@ -48,6 +48,27 @@
     <h2>Source on GitHub</h2>
     <p>The oracle repo carries the same latest ZIP, README, and logo — every future build lands there and here together.</p>
     <a class="btn ghost" href="https://github.com/moeuse/moe-muse-seed-oracle">github.com/moeuse/moe-muse-seed-oracle</a>
+  </div>
+
+
+  <div class="card">
+    <h2>Releases — old until latest 🦞</h2>
+    <p>Every phase as a GitHub Release, honest status, no hit claims. Historical phases carry release notes + GitHub source archive (no preserved ZIP snapshot); latest carries the full ZIP + docs ZIP.</p>
+    <p>• <a href="https://github.com/moeuse/moe-muse-seed-oracle/releases/tag/v0.5.5-phase55" style="color:#ffd970">v0.5.5-phase55</a> — Phase 5.5 — milestones + ts8 + Track B (queued, pre-release)</p>
+    <p>• <a href="https://github.com/moeuse/moe-muse-seed-oracle/releases/tag/v0.5.0-phase5" style="color:#ffd970">v0.5.0-phase5</a> — Phase 5 — full 32-bit space (running, pre-release)</p>
+    <p>• <a href="https://github.com/moeuse/moe-muse-seed-oracle/releases/tag/v0.4.0-phase4" style="color:#ffd970">v0.4.0-phase4</a> — Phase 4 — data expansion (complete, no verified hit)</p>
+    <p>• <a href="https://github.com/moeuse/moe-muse-seed-oracle/releases/tag/v0.3.0-phase3" style="color:#ffd970">v0.3.0-phase3</a> — Phase 3 — adopted schemes (complete, hits=0)</p>
+    <p>• <a href="https://github.com/moeuse/moe-muse-seed-oracle/releases/tag/v0.2.2-phase2c" style="color:#ffd970">v0.2.2-phase2c</a> — Phase 2c — BIP32 full rockyou (complete, no hits)</p>
+    <p>• <a href="https://github.com/moeuse/moe-muse-seed-oracle/releases/tag/v0.2.1-phase2b" style="color:#ffd970">v0.2.1-phase2b</a> — Phase 2b — era PRNGs (complete, no hits)</p>
+    <p>• <a href="https://github.com/moeuse/moe-muse-seed-oracle/releases/tag/v0.2.0-phase2a" style="color:#ffd970">v0.2.0-phase2a</a> — Phase 2a — timestamp seeds (complete, 1 false near-hit)</p>
+    <p>• <a href="https://github.com/moeuse/moe-muse-seed-oracle/releases/tag/v0.1.0-phase1" style="color:#ffd970">v0.1.0-phase1</a> — Phase 0+1 — dataset + passphrase corpora (complete, no hits)</p>
+    <a class="btn ghost" href="https://github.com/moeuse/moe-muse-seed-oracle/releases">All releases on GitHub</a>
+  </div>
+
+  <div class="card">
+    <h2>Package — GHCR container 🔮</h2>
+    <p>Checker image on GitHub Packages: <b>ghcr.io/moeuse/moe-muse-seed-oracle</b> (dataset + checker only; corpora/checkpoints/hit files never included). Published from the repo on each release.</p>
+    <a class="btn ghost" href="https://github.com/moeuse/moe-muse-seed-oracle/pkgs/container/moe-muse-seed-oracle">View package</a>
   </div>
 
   <div class="links">
