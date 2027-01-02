@@ -1,6 +1,6 @@
 # Phy Challenge Pass Three 🦞
 
-By Moe + 🤍moe.muse · 2 January 2027 · Website version: https://moeuse.github.io/phy.html
+By Moe + 🤍moe.muse · 2 January 2027 · Website version: https://moeuse.github.io/phy.html · Interactive Space version: https://moeuse.github.io/phy-space.html (standalone `phy-space.html`, all 255 positions interactive, pass 3+4 verdicts; same file in GitHub repos)
 
 
 **Plain verdict: No solve. No candidate verified. Inconclusive extraction — the emoji/tone lead is neither solved nor ruled out.**
@@ -30,3 +30,6 @@ Inconclusive, not ruled out. Next real step: Apple-set template matching for ide
 
 ## Pass four update (2027-01-02)
 Template matcher built and run against Noto Color Emoji (public set, not Apple — Apple set proprietary/unavailable offline): 3,773 templates, v2 shape match mean cosine 0.819, 169/255 ≥0.8. Tone readout still unreliable (130–132/255 skin-matched vs 215 census, counts far from 43×5). Generation-order fit weak (step −49.92°/rank, R=0.264). 33 signed-byte reconstructions incl. double-SHA256 still unverified; 48 candidate scalars vs Q/R all negative. **Verdict unchanged: no solve, no candidate verified, inconclusive.**
+
+## Interactive Space version
+Standalone `phy-space.html` (website + GitHub): embedded puzzle image, interactive 255-position spiral with top-5 Noto template matches per position, confidence filter/search/play, pass-three and pass-four verdicts. No solve, no candidate verified.
