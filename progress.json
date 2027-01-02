@@ -1,1 +1,19 @@
-{"completed": ["Phase 1 passphrase corpora", "Phase 2a timestamps (1 false near-hit)", "Phase 2b era PRNGs", "Phase 2c BIP32 full rockyou", "Phase 3 adopted schemes (no hits)", "Phase 4 data expansion (2 false near-hits, no verified hit)"], "detail": "Phase 4 complete 2027-01-02 11:16 WIB, no verified hit (23,692,613 corpus lines; 2 low-32 near-hits independently verified as false positives). Phase 5 full 32-bit space running since 11:18 WIB: 5a-near timestamp seeds complete 18:33 WIB (2013 range 31,536,000 of 31,536,000 seeds and 2015-01-15..2016 range 30,326,400 of 30,326,400 seeds; 3 low-32 near-hits independently verified as false positives, no verified hit), 5b-near era PRNGs running (2013 range: py-mt complete at 31,536,000 mode-seeds, mt-genrand 31,536,000 of 31,536,000 mode-seeds checkpointed at 18:45 WIB, then glibc-rand-byte, glibc-rand31, java-random, java-long, php-mt-byte, then the 2015-01-15..2016 range), then far ranges. Phase 5 covers 4,262,221,696 seed positions per scheme outside the Phase 2 window (never repeated); percent counts checkpointed seed positions across both 5a and 5b (5b mode-seeds scaled by 1/7 modes) against 2 x 4,262,221,696.", "hits": 0, "next": "Phase 6 deep/stretch at scale (auto after Phase 5)", "percent": 0.8, "phase": "5", "phase_name": "Full 32-bit space", "queue": "5 running, 6-14 build-ready, 15 Verdict auto, 16-1000 auto-expansion", "status": "running - Phase 5b-near era PRNGs (2013, glibc-rand-byte)", "updated_wib": "2027-01-02 18:45"}
+{
+ "completed": [
+  "Phase 1 passphrase corpora",
+  "Phase 2a timestamps (1 false near-hit)",
+  "Phase 2b era PRNGs",
+  "Phase 2c BIP32 full rockyou",
+  "Phase 3 adopted schemes (no hits)",
+  "Phase 4 data expansion (2 false near-hits, no verified hit)"
+ ],
+ "detail": "Phase 4 complete 2027-01-02 11:16 WIB, no verified hit (23,692,613 corpus lines; 2 low-32 near-hits verified false positives). Phase 5 full 32-bit space running since 11:18 WIB: 5a-near timestamp seeds complete (2013: 31,536,000/31,536,000; 2015-01-15..2016: 30,326,400/30,326,400; 3 low-32 near-hits verified false positives, no verified hit). 5b-near era PRNGs: 2013 range all 7 modes complete (220,752,000 mode-seeds); 2015-01-15..2016 range py-mt and mt-genrand complete, glibc-rand-byte in progress (10,350,000/30,326,400 checkpointed at 18:56 WIB), then glibc-rand31, java-random, java-long, php-mt-byte, then far ranges. Total 5b checkpointed 291,754,800 mode-seeds. Percent counts checkpointed seed positions across 5a and 5b (5b scaled 1/7) against 2 x 4,262,221,696. Phase 5.5 (milestones + ts8 ms/us encodings + Track B small-int sweep, 18/18 planted tests) built and queued after Phase 5. Hygiene audit 2027-01-02: py-mt cross-plant bit-identical, no definition drift. Scanner now self-healing under oracle-harness.service (auto-restart 10s, kill-tested, no duplicates).",
+ "hits": 0,
+ "next": "Phase 5.5 milestones + ts8 + Track B (queued, auto after Phase 5), then Phase 6",
+ "percent": 1.2,
+ "phase": "5",
+ "phase_name": "Full 32-bit space",
+ "queue": "5 running, 5.5 queued, 6-14 build-ready, 15 Verdict auto, 16-1000 auto-expansion",
+ "status": "running - Phase 5b-near era PRNGs (2015-01-15..2016, glibc-rand-byte), self-healing under oracle-harness.service",
+ "updated_wib": "2027-01-02 18:56"
+}
