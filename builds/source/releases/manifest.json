@@ -1,0 +1,58 @@
+[
+ {
+  "tag": "v0.1.0-phase1",
+  "title": "Phase 0+1 \u2014 dataset, checker, passphrase corpora",
+  "date": "2027-01-01 20:55 WIB",
+  "prerelease": false,
+  "notes_file": "releases/v0.1.0-phase1.md"
+ },
+ {
+  "tag": "v0.2.0-phase2a",
+  "title": "Phase 2a \u2014 timestamp seeds",
+  "date": "2027-01-01 21:38 WIB",
+  "prerelease": false,
+  "notes_file": "releases/v0.2.0-phase2a.md"
+ },
+ {
+  "tag": "v0.2.1-phase2b",
+  "title": "Phase 2b \u2014 era PRNGs",
+  "date": "2027-01-01 21:48 WIB",
+  "prerelease": false,
+  "notes_file": "releases/v0.2.1-phase2b.md"
+ },
+ {
+  "tag": "v0.2.2-phase2c",
+  "title": "Phase 2c \u2014 BIP32 full rockyou",
+  "date": "2027-01-01 23:38 WIB",
+  "prerelease": false,
+  "notes_file": "releases/v0.2.2-phase2c.md"
+ },
+ {
+  "tag": "v0.3.0-phase3",
+  "title": "Phase 3 \u2014 adopted schemes + gaps",
+  "date": "2027-01-02 04:52 WIB",
+  "prerelease": false,
+  "notes_file": "releases/v0.3.0-phase3.md"
+ },
+ {
+  "tag": "v0.4.0-phase4",
+  "title": "Phase 4 \u2014 data expansion",
+  "date": "2027-01-02 11:16 WIB",
+  "prerelease": false,
+  "notes_file": "releases/v0.4.0-phase4.md"
+ },
+ {
+  "tag": "v0.5.0-phase5",
+  "title": "Phase 5 \u2014 full 32-bit space (running)",
+  "date": "2027-01-02 11:18 WIB start",
+  "prerelease": true,
+  "notes_file": "releases/v0.5.0-phase5.md"
+ },
+ {
+  "tag": "v0.5.5-phase55",
+  "title": "Phase 5.5 \u2014 milestones + ts8 + Track B (queued)",
+  "date": "2027-01-02 built",
+  "prerelease": true,
+  "notes_file": "releases/v0.5.5-phase55.md"
+ }
+]
