@@ -5,6 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The moe.muse Seed Oracle 🦞🔮 — Hunting the Seed Behind the Bitcoin Puzzle</title>
 <meta name="description" content="83 solved Bitcoin puzzles leak 3,767 low bits of a deterministic wallet. The moe-muse-seed-oracle tests wallet-generation hypotheses against all of them at once. No key found yet — honest odds, phase after phase.">
+<meta property="og:title" content="The moe.muse Seed Oracle 🦞🔮 — Hunting the Seed Behind the Bitcoin Puzzle">
+<meta property="og:description" content="83 solved Bitcoin puzzles leak 3,767 low bits of a deterministic wallet. The moe-muse-seed-oracle tests wallet-generation hypotheses against all of them at once. No key found yet — honest odds, phase after phase.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://moeuse.github.io/logo.webp">
+<meta name="twitter:card" content="summary">
 <link rel="icon" href="logo.webp">
 <style>
   * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -79,7 +84,7 @@
   </nav>
 
   <h2 id="quote">A few words about the puzzle</h2>
-  <p>On 15 January 2015, someone funded a ladder of Bitcoin addresses with a peculiar pattern: puzzle #<i>n</i> holds roughly <i>n</i> × 0.001 BTC, and its private key lives in the range [2<sup>n−1</sup>, 2<sup>n</sup>). Small puzzles fell quickly. Each next one is twice as hard. By the end of 2026, 83 of 160 were solved — the latest, #135, in July 2026 after months on a GPU farm — and 903 BTC still waits in the 77 that remain.</p>
+  <p>On 15 January 2015, someone funded a ladder of Bitcoin addresses with a peculiar pattern: puzzle #<i>n</i> holds roughly <i>n</i> × 0.1 BTC, and its private key lives in the range [2<sup>n−1</sup>, 2<sup>n</sup>). Small puzzles fell quickly. Each next one is twice as hard. By the end of 2026, 83 of 160 were solved — the latest, #135, in July 2026 after months on a GPU farm — and 903 BTC still waits in the 77 that remain.</p>
   <p>Brute force dies against doubling ranges. Kangaroo (Pollard's rho for interval discrete logs) does better where a public key is exposed, but puzzle #140 alone is ~2<sup>70</sup> operations. We ran Kangaroo solvers for months; we parked them on 1 January 2027, because there is exactly one idea that beats compute — if a single forum post is telling the truth.</p>
   <blockquote>“A few words about the puzzle. There is no pattern. It is just consecutive keys from a deterministic wallet (masked with leading 000...0001 to set difficulty).”
     <span class="src">— BitcoinTalk, 27 April 2017, account “saatoshi_rising”, registered that morning, one post ever. Authorship claimed, never signed or proven; the account's on-chain statements match the chain.</span>
@@ -116,7 +121,7 @@
     <tr><td class="phase">0 · Dataset &amp; checker</td><td>83 constraints, 3,767 bits, planted tests, pre-committed hit definition, private-first FOUND handling</td><td class="done">✅ Complete</td></tr>
     <tr><td class="phase">1 · Passphrases &amp; brainwallets</td><td>SHA-256-counter family (455M evaluations), iterated chains, BIP32 paths, Electrum-old over rockyou/BIP39-pairs/english/curated corpora</td><td class="done">✅ Complete — no hits</td></tr>
     <tr><td class="phase">2a · Timestamp seeds</td><td>2014-01-01…2015-01-15, 4 encodings × 8 templates × 3 offsets — 3.14 billion evaluations</td><td class="done">✅ Complete — one low-32 near-hit, independently verified false positive</td></tr>
-    <tr><td class="phase">2b · Era PRNGs</td><td>Python MT, raw MT19937, glibc, Java, PHP — 7 modes, 229M seed evaluations</td><td class="done">✅ Complete — no hits</td></tr>
+    <tr><td class="phase">2b · Era PRNGs</td><td>Python MT, raw MT19937, glibc, Java, PHP — 7 modes over the Phase 2 window only — 229M seed evaluations (Phase 5 later sweeps the full 2<sup>32</sup> space)</td><td class="done">✅ Complete — no hits</td></tr>
     <tr><td class="phase">2c · BIP32 × full rockyou</td><td>14.3M passwords × 2 seed sources × 9 paths × 3 offsets, fast secp256k1 engine</td><td class="running">🔮 Running</td></tr>
     <tr><td class="phase">3 · Adopted schemes</td><td>Casascius, BIP39/Electrum-2 seed sources, Armory chain, sliding offsets 0..128 LSB+MSB</td><td class="ready">Build ready · tests 16/16</td></tr>
     <tr><td class="phase">4 · Data expansion</td><td>11.7M novel corpus lines (creator phrasing, BTC slang, Indonesian/Malay, phrase pairs), forensics, census, unsolved-side verification</td><td class="ready">Build ready · tests 11/11</td></tr>

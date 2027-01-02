@@ -5,6 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Live Progress — moe.muse seed oracle 🦞🔮</title>
 <meta name="description" content="Live progress of the moe-muse-seed-oracle hunt: current phase, percent, completed phases, hits.">
+<meta property="og:title" content="Live Progress — moe.muse seed oracle 🦞🔮">
+<meta property="og:description" content="Live progress of the moe-muse-seed-oracle hunt: current phase, percent, completed phases, hits.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://moeuse.github.io/logo.webp">
+<meta name="twitter:card" content="summary">
 <link rel="icon" href="logo.webp">
 <style>
   * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -38,6 +43,7 @@
   <h1>Live Progress 🦞🔮</h1>
   <p class="tag"><span class="pulse"></span><span id="updated">Loading oracle state…</span></p>
 
+  <noscript><div class="card"><p>Live progress needs JavaScript. Raw state: <a href="progress.json">progress.json</a> · Phase 5 running, no verified hit (see article/builds for latest synced state).</p></div></noscript>
   <div class="card">
     <div class="phase" id="phase">—</div>
     <div class="bar"><div class="fill" id="fill"></div></div>
@@ -73,7 +79,7 @@ fetch('progress.json?t=' + Date.now()).then(r => r.json()).then(d => {
   document.getElementById('next').textContent = d.next;
   document.getElementById('queue').textContent = d.queue;
   document.getElementById('hits').textContent = d.hits;
-}).catch(() => { document.getElementById('updated').textContent = 'Oracle state unavailable right now.'; });
+}).catch(() => { document.getElementById('updated').textContent = 'Oracle state unavailable right now — try progress.json directly.'; document.getElementById('detail').innerHTML = 'Fetch failed. Raw state: <a href="progress.json">progress.json</a>'; });
 </script>
 </body>
 </html>
