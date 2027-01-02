@@ -80,6 +80,8 @@
 <h2>Candidates tested — all negative</h2>
 <p>Base-5 quantile digits, 3-bit packed digits, and binary threshold strings across grey levels 60–220, forward, reverse and inverted, tested as both key and nonce against the known public key. No hit. Combined with pass two, grey-proxy encodings in radius order are extensively negative — but that does not rule out true tone/identity encoding, given low extraction confidence and unknown generation order.</p>
 <p>We also tested 18 reconstructions of the signed message bytes; none verified in our hands, so the exact signed bytes remain unrecovered.</p>
+<h2>Pass four update</h2>
+<p>Template matcher built and run against Noto Color Emoji (public set, not Apple — the Apple set is proprietary and unavailable offline): 3,773 templates, shape-match mean cosine 0.819, 169 of 255 positions at 0.8 or better. Tone readout is still unreliable — only about 130 of 255 matched as skin-bearing against a census of 215, with counts far from 43 per tone. Generation-order fit stays weak, 33 signed-byte reconstructions still unverified, and 48 candidate scalars tested against the public key were all negative. <b>Verdict unchanged: no solve, no candidate verified, inconclusive.</b></p>
 <h2>Next steps</h2>
 <ul>
 <li>Apple-set template matching for identity + tone at each of the 255 positions.</li>

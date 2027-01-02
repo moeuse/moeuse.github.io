@@ -27,3 +27,6 @@ New pass-three candidates tested as d (point=Q) and k (point=R), ±: base-5 quan
 
 ## Conclusion
 Inconclusive, not ruled out. Next real step: Apple-set template matching for identity+tone per position, recover generation order from quantised angles, recover exact signed bytes for z, then test sequence against Q/R and s·k ≡ z + r·d (mod n).
+
+## Pass four update (2027-01-02)
+Template matcher built and run against Noto Color Emoji (public set, not Apple — Apple set proprietary/unavailable offline): 3,773 templates, v2 shape match mean cosine 0.819, 169/255 ≥0.8. Tone readout still unreliable (130–132/255 skin-matched vs 215 census, counts far from 43×5). Generation-order fit weak (step −49.92°/rank, R=0.264). 33 signed-byte reconstructions incl. double-SHA256 still unverified; 48 candidate scalars vs Q/R all negative. **Verdict unchanged: no solve, no candidate verified, inconclusive.**
