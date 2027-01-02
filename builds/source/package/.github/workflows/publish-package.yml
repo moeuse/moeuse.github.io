@@ -1,0 +1,26 @@
+name: Publish GHCR package
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+permissions:
+  contents: read
+  packages: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: docker/login-action@v3
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+      - uses: docker/build-push-action@v6
+        with:
+          context: .
+          file: package/Dockerfile
+          push: true
+          tags: |
+            ghcr.io/moeuse/moe-muse-seed-oracle:latest
+            ghcr.io/moeuse/moe-muse-seed-oracle:${{ github.ref_name }}
